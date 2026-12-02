@@ -53,7 +53,7 @@ It's a single HTML file. There's nothing to install, and everything runs locally
 ## What you need
 
 1. **An original Xbox that can transfer saves**, usually a modded console with FTP access, such as one running a custom dashboard. You need to copy saves off the console and back onto it.
-2. **Madden NFL 07's save signing key.** The Xbox rejects saves that aren't properly signed, so the editor needs this key to sign your edited save. **It isn't included in this project**; you supply it yourself. It's a 32-character hex value. You only paste it once, because your browser remembers it.
+2. **Madden NFL 07's save signing key.** The Xbox rejects saves that aren't properly signed, so the editor needs this key to sign your edited save. **It isn't included in this project**; you supply it yourself. It's a 32-character hex value. You only paste it once, because your browser remembers it. There are ways to acquire this with certain tools. "if you **C**an **L**ook up **A**t **U**nder the **D**ining tabl**E**"
 3. **A modern browser:** Chrome, Edge or Firefox.
 
 ---
