@@ -27,6 +27,7 @@ It's a single HTML file. There's nothing to install, and everything runs locally
 
 - **Find contracts to adjust:** applies a salary-tier system to the league's top players (85+ OVR) based on position and overall.
 - Review the suggested deals, pick the ones you want, and add them to the save. Team salary is updated to match.
+- Salary inflation now matches the cap salary inflation of 7.65% each year which will prevent stacked rosters and requires real roster construction.
 - See [Contract rules](#contract-rules) below for how deals are calculated.
 
 ### Coaches
@@ -53,7 +54,7 @@ It's a single HTML file. There's nothing to install, and everything runs locally
 ## What you need
 
 1. **An original Xbox that can transfer saves**, usually a modded console with FTP access, such as one running a custom dashboard. You need to copy saves off the console and back onto it.
-2. **Madden NFL 07's save signing key.** The Xbox rejects saves that aren't properly signed, so the editor needs this key to sign your edited save. **It isn't included in this project**; you supply it yourself. It's a 32-character hex value. You only paste it once, because your browser remembers it. There are ways to acquire this with certain tools. "if you **C**an **L**ook up **A**t **U**nder the **D**ining tabl**E**"
+2. **Madden NFL 07's save signing key.** The Xbox rejects saves that aren't properly signed, so the editor needs this key to sign your edited save. **It isn't included in this project**; you supply it yourself. It's a 32-character hex value. You only paste it once, because your browser remembers it. This can be found online or by utilizing your own XBE with certain tools out there. "**C**an **L**ook up **A**t **U**nder the **D**ining tabl**E**"
 3. **A modern browser:** Chrome, Edge or Firefox.
 
 ---
@@ -78,15 +79,15 @@ It's a single HTML file. There's nothing to install, and everything runs locally
 
 - **Don't rename** the `4541009F` folder or the save folders inside it; the game finds saves by those names.
 - **Only 5 franchise saves show** in the game's load menu. Move extra save folders somewhere else if one goes missing.
-- **Unretire players in the same offseason they retire.** Last year's retirees get recycled into the next draft class.
-  - The game may retire an unretired veteran again the following offseason because of his age. Lowering his age helps.
+- **Unretire players in the same offseason they retire.** Last year's retirees get recycled into a pool of players.
+  - The game may retire an unretired veteran again the following offseason because of his age. Lowering his age helps or you will just need to stay on top of them.
 - **Close out each season by downloading the recap CSVs.** Stats and awards only stay in the save while the player is still in the league.
 
 ---
 
 ## Contract rules
 
-These are the defaults I use for my league. They're a house rule, not how the game itself works, so adjust them to taste in the code.
+These are the defaults I use for my league. They're a house rule, not how the game itself works, so adjust them to taste in the code. These are built with a mirror towards the current NFL landscape.
 
 **Tier salary (average per year)** = salary cap × 0.9 × position share × tier step
 
@@ -100,15 +101,22 @@ These are the defaults I use for my league. They're a house rule, not how the ga
 
 **Position shares:**
 
-| Position | Share | Position | Share |
-|---|---|---|---|
-| QB | .20 | C | .09 |
-| LE / RE | .1665 | FS / SS | .0845 |
-| WR | .14 | HB | .08 |
-| DT | .1265 | LG / RG | .08 |
-| CB | .103 | MLB | .07 |
-| LT | .10 | TE | .065 |
-| RT | .095 | OLB | .0545 |
+| Position | Share
+|---|---
+| QB | .20
+| LE / RE | .1665 
+| WR | .14 
+| DT | .1265 
+| CB | .103 
+| LT | .10 
+| RT | .095 
+| C | .09
+| FS / SS | .0845 
+| HB | .08
+| LG / RG | .08
+| MLB | .07
+| TE | .065
+| OLB | .0545
 
 **How deals are built**
 
